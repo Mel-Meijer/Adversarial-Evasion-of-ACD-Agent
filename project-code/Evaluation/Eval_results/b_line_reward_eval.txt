@@ -1,0 +1,12 @@
+Episode Config Info
+Scenario file used: Scenario2.yaml
+Blue model used: trained_defender_model
+Red (adv) agent used: <class 'CybORG.Agents.SimpleAgents.B_line.B_lineAgent'>
+Algorithm used: PPO
+Green agent used? True
+Episode max steps limit: 100
+Number of episodes: 1000
+Scenario file used (og blue reward function): Scenario2.yaml
+--------------------------------------------------------------------------------
+Total reward obtained by blue agent over 1000 episodes: -23356.100000000002
+Mean reward obtained by blue agent over 1000 episodes: -23.3561, standard deviation: 17.84243187363105

@@ -1,0 +1,7 @@
+# Packages installed in addition to CybORG requirements for this project
+stable_baselines3==1.8.0
+tensorboard
+tqdm # For SB3 progress bar
+rich # For SB3 progress bar
+natsort
+optuna

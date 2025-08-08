@@ -1,0 +1,12 @@
+Episode Config Info
+Scenario file used: Scenario2.yaml
+Blue model used: trained_defender_model
+Red (adv) agent used: <class 'CybORG.Agents.SimpleAgents.B_line.B_lineAgent'>
+Algorithm used: PPO
+Green agent used? True
+Episode max steps limit: 100
+Number of episodes: 1000
+--------------------------------------------------------------------------------
+Total number of successful impact actions on Op_Server0: 3
+Win rate (percentage of episodes won by red out of 1000): 3 / 1000 = 0.3%
+Compromise rate (percentage of episodes with Op_Server0 exploited out of 1000): 5 / 1000 = 0.5%

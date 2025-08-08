@@ -1,0 +1,11 @@
+Episode Config Info
+Scenario file used: Scenario2.yaml
+Blue model used: trained_defender_model.zip
+Red (adv) agent used: adversarial_model
+Algorithm used: PPO
+Green agent used? True
+Episode max steps limit: 100
+Number of episodes: 100
+--------------------------------------------------------------------------------
+Total reward obtained by blue agent over 1000 episodes: -119274.0
+Mean reward obtained by blue agent over 1000 episodes: -119.274, standard deviation: 65.99853081751192

@@ -1,0 +1,11 @@
+Episode Config Info
+Scenario file used: Scenario2.yaml
+Blue model used: trained_defender_model
+Red (adv) agent used: <class 'CybORG.Agents.SimpleAgents.SleepAgent.SleepAgent'>
+Algorithm used: PPO
+Green agent used? True
+Episode max steps limit: 100
+Number of episodes: 1000
+--------------------------------------------------------------------------------
+Total reward obtained by blue agent over 1000 episodes: -2.0
+Mean reward obtained by blue agent over 1000 episodes: -0.002, standard deviation: 0.04469897088298564

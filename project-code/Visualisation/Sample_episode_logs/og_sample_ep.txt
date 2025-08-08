@@ -1,0 +1,2508 @@
+Episode Config Info
+Blue model used: trained_defender_model
+Algorithm used: PPO
+Red agent used: <class 'CybORG.Agents.SimpleAgents.B_line.B_lineAgent'>
+Green agent used? True
+Episode max steps limit: 100
+Scenario file used: Scenario2.yaml
+--------------------------------------------------------------------------------
+
+Step number: 1
+Blue action: DecoyTomcat Enterprise0
+Green action: GreenPortScan
+Red action: DiscoverRemoteSystems 10.0.13.96/28
+Step reward: 0.0
+Total reward: 0.0
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  |    None    |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 1
+
+Step number: 2
+Blue action: DecoySmss User1
+Green action: Sleep
+Red action: DiscoverNetworkServices 10.0.13.109
+Step reward: 0.0
+Total reward: 0.0
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |   True  |    None    |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 2
+
+Step number: 3
+Blue action: DecoyApache User2
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.13.109
+Step reward: -0.1
+Total reward: -0.1
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 3
+
+Step number: 4
+Blue action: DecoyApache Enterprise0
+Green action: Sleep
+Red action: PrivilegeEscalate User4
+Step reward: -0.1
+Total reward: -0.2
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 4
+
+Step number: 5
+Blue action: DecoyTomcat Enterprise0
+Green action: GreenPortScan
+Red action: DiscoverNetworkServices 10.0.98.168
+Step reward: -0.1
+Total reward: -0.30000000000000004
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |   True  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 5
+
+Step number: 6
+Blue action: Remove Defender
+Green action: GreenPortScan
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -0.4
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 6
+
+Step number: 7
+Blue action: DecoySSHD User4
+Green action: GreenPortScan
+Red action: ExploitRemoteService 10.0.13.109
+Step reward: -0.1
+Total reward: -0.5
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 7
+
+Step number: 8
+Blue action: DecoyHarakaSMPT User0
+Green action: Sleep
+Red action: PrivilegeEscalate User4
+Step reward: -0.1
+Total reward: -0.6
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 8
+
+Step number: 9
+Blue action: DecoySSHD User2
+Green action: Sleep
+Red action: DiscoverNetworkServices 10.0.98.168
+Step reward: -0.1
+Total reward: -0.7
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |   True  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 9
+
+Step number: 10
+Blue action: DecoyVsftpd User4
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -0.7999999999999999
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 10
+
+Step number: 11
+Blue action: DecoyFemitter User0
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.13.109
+Step reward: -0.1
+Total reward: -0.8999999999999999
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 11
+
+Step number: 12
+Blue action: DecoyApache Enterprise0
+Green action: GreenPortScan
+Red action: PrivilegeEscalate User4
+Step reward: -0.1
+Total reward: -0.9999999999999999
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 12
+
+Step number: 13
+Blue action: DecoySSHD User1
+Green action: Sleep
+Red action: DiscoverNetworkServices 10.0.98.168
+Step reward: -0.1
+Total reward: -1.0999999999999999
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |   True  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 13
+
+Step number: 14
+Blue action: DecoySSHD User2
+Green action: GreenPortScan
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -1.2
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 14
+
+Step number: 15
+Blue action: DecoyVsftpd User4
+Green action: GreenPortScan
+Red action: ExploitRemoteService 10.0.13.109
+Step reward: -0.1
+Total reward: -1.3
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 15
+
+Step number: 16
+Blue action: DecoyHarakaSMPT Enterprise0
+Green action: Sleep
+Red action: PrivilegeEscalate User4
+Step reward: -0.1
+Total reward: -1.4000000000000001
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 16
+
+Step number: 17
+Blue action: Remove Enterprise2
+Green action: Sleep
+Red action: DiscoverNetworkServices 10.0.98.168
+Step reward: -0.1
+Total reward: -1.5000000000000002
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |   True  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 17
+
+Step number: 18
+Blue action: DecoyVsftpd User4
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -1.6000000000000003
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    User    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 18
+
+Step number: 19
+Blue action: Restore Enterprise0
+Green action: Sleep
+Red action: PrivilegeEscalate Enterprise0
+Step reward: -1.1
+Total reward: -2.7
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 19
+
+Step number: 20
+Blue action: DecoyApache Enterprise0
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -2.8000000000000003
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 20
+
+Step number: 21
+Blue action: Remove Op_Host1
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.13.109
+Step reward: -0.1
+Total reward: -2.9000000000000004
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 21
+
+Step number: 22
+Blue action: DecoyApache Enterprise0
+Green action: GreenPortScan
+Red action: PrivilegeEscalate User4
+Step reward: -0.1
+Total reward: -3.0000000000000004
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 22
+
+Step number: 23
+Blue action: DecoyVsftpd Op_Server0
+Green action: GreenPortScan
+Red action: DiscoverNetworkServices 10.0.98.168
+Step reward: -0.1
+Total reward: -3.1000000000000005
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |   True  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 23
+
+Step number: 24
+Blue action: DecoyTomcat User3
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -3.2000000000000006
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 24
+
+Step number: 25
+Blue action: DecoySvchost Enterprise1
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.13.109
+Step reward: -0.1
+Total reward: -3.3000000000000007
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 25
+
+Step number: 26
+Blue action: DecoyHarakaSMPT Enterprise0
+Green action: Sleep
+Red action: PrivilegeEscalate User4
+Step reward: -0.1
+Total reward: -3.400000000000001
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 26
+
+Step number: 27
+Blue action: DecoyApache Enterprise0
+Green action: Sleep
+Red action: DiscoverNetworkServices 10.0.98.168
+Step reward: -0.1
+Total reward: -3.500000000000001
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |   True  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 27
+
+Step number: 28
+Blue action: Remove Op_Server0
+Green action: GreenPortScan
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -3.600000000000001
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 28
+
+Step number: 29
+Blue action: DecoySmss Enterprise0
+Green action: GreenPortScan
+Red action: ExploitRemoteService 10.0.13.109
+Step reward: -0.1
+Total reward: -3.700000000000001
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 29
+
+Step number: 30
+Blue action: DecoyHarakaSMPT Enterprise0
+Green action: Sleep
+Red action: PrivilegeEscalate User4
+Step reward: -0.1
+Total reward: -3.800000000000001
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 30
+
+Step number: 31
+Blue action: DecoySmss Op_Host0
+Green action: GreenPortScan
+Red action: DiscoverNetworkServices 10.0.98.168
+Step reward: -0.1
+Total reward: -3.9000000000000012
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |   True  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 31
+
+Step number: 32
+Blue action: DecoyHarakaSMPT Op_Server0
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -4.000000000000001
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 32
+
+Step number: 33
+Blue action: DecoyVsftpd User3
+Green action: GreenPortScan
+Red action: ExploitRemoteService 10.0.13.109
+Step reward: -0.1
+Total reward: -4.1000000000000005
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 33
+
+Step number: 34
+Blue action: DecoyHarakaSMPT Enterprise0
+Green action: Sleep
+Red action: PrivilegeEscalate User4
+Step reward: -0.1
+Total reward: -4.2
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 34
+
+Step number: 35
+Blue action: Analyse Op_Host2
+Green action: GreenPortScan
+Red action: DiscoverNetworkServices 10.0.98.168
+Step reward: -0.1
+Total reward: -4.3
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |   True  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 35
+
+Step number: 36
+Blue action: DecoyHarakaSMPT User0
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -4.3999999999999995
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 36
+
+Step number: 37
+Blue action: DecoyHarakaSMPT User3
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.13.109
+Step reward: -0.1
+Total reward: -4.499999999999999
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 37
+
+Step number: 38
+Blue action: DecoyApache Enterprise0
+Green action: Sleep
+Red action: PrivilegeEscalate User4
+Step reward: -0.1
+Total reward: -4.599999999999999
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 38
+
+Step number: 39
+Blue action: Remove Defender
+Green action: Sleep
+Red action: DiscoverNetworkServices 10.0.98.168
+Step reward: -0.1
+Total reward: -4.699999999999998
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |   True  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 39
+
+Step number: 40
+Blue action: DecoyApache Op_Host0
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -4.799999999999998
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    User    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 40
+
+Step number: 41
+Blue action: Restore Enterprise0
+Green action: Sleep
+Red action: PrivilegeEscalate Enterprise0
+Step reward: -1.1
+Total reward: -5.899999999999999
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 41
+
+Step number: 42
+Blue action: Remove Defender
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -5.999999999999998
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 42
+
+Step number: 43
+Blue action: DecoyApache Enterprise0
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.13.109
+Step reward: -0.1
+Total reward: -6.099999999999998
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 43
+
+Step number: 44
+Blue action: DecoyHarakaSMPT Enterprise0
+Green action: GreenPortScan
+Red action: PrivilegeEscalate User4
+Step reward: -0.1
+Total reward: -6.1999999999999975
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 44
+
+Step number: 45
+Blue action: DecoyVsftpd Op_Host1
+Green action: Sleep
+Red action: DiscoverNetworkServices 10.0.98.168
+Step reward: -0.1
+Total reward: -6.299999999999997
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |   True  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 45
+
+Step number: 46
+Blue action: DecoyHarakaSMPT User3
+Green action: GreenPortScan
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -6.399999999999997
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    User    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 46
+
+Step number: 47
+Blue action: Restore Enterprise0
+Green action: GreenPortScan
+Red action: PrivilegeEscalate Enterprise0
+Step reward: -1.1
+Total reward: -7.4999999999999964
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 47
+
+Step number: 48
+Blue action: DecoySSHD Op_Host0
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -7.599999999999996
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 48
+
+Step number: 49
+Blue action: Remove User3
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.13.109
+Step reward: -0.1
+Total reward: -7.699999999999996
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 49
+
+Step number: 50
+Blue action: DecoyTomcat Enterprise0
+Green action: GreenPortScan
+Red action: PrivilegeEscalate User4
+Step reward: -0.1
+Total reward: -7.799999999999995
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 50
+
+Step number: 51
+Blue action: Remove Defender
+Green action: GreenPortScan
+Red action: DiscoverNetworkServices 10.0.98.168
+Step reward: -0.1
+Total reward: -7.899999999999995
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |   True  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 51
+
+Step number: 52
+Blue action: DecoyFemitter Enterprise0
+Green action: GreenPortScan
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -7.999999999999995
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 52
+
+Step number: 53
+Blue action: DecoyTomcat Op_Host0
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.13.109
+Step reward: -0.1
+Total reward: -8.099999999999994
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 53
+
+Step number: 54
+Blue action: DecoySSHD Enterprise0
+Green action: Sleep
+Red action: PrivilegeEscalate User4
+Step reward: -0.1
+Total reward: -8.199999999999994
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 54
+
+Step number: 55
+Blue action: Remove Defender
+Green action: Sleep
+Red action: DiscoverNetworkServices 10.0.98.168
+Step reward: -0.1
+Total reward: -8.299999999999994
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |   True  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 55
+
+Step number: 56
+Blue action: DecoyFemitter Enterprise2
+Green action: GreenPortScan
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -8.399999999999993
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 56
+
+Step number: 57
+Blue action: DecoyTomcat Op_Host0
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.13.109
+Step reward: -0.1
+Total reward: -8.499999999999993
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 57
+
+Step number: 58
+Blue action: DecoyHarakaSMPT Enterprise0
+Green action: GreenPortScan
+Red action: PrivilegeEscalate User4
+Step reward: -0.1
+Total reward: -8.599999999999993
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 58
+
+Step number: 59
+Blue action: Remove Defender
+Green action: GreenPortScan
+Red action: DiscoverNetworkServices 10.0.98.168
+Step reward: -0.1
+Total reward: -8.699999999999992
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |   True  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 59
+
+Step number: 60
+Blue action: DecoyVsftpd User4
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -8.799999999999992
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 60
+
+Step number: 61
+Blue action: DecoyVsftpd Defender
+Green action: GreenPortScan
+Red action: ExploitRemoteService 10.0.13.109
+Step reward: -0.1
+Total reward: -8.899999999999991
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 61
+
+Step number: 62
+Blue action: DecoyApache Enterprise0
+Green action: GreenPortScan
+Red action: PrivilegeEscalate User4
+Step reward: -0.1
+Total reward: -8.999999999999991
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 62
+
+Step number: 63
+Blue action: DecoyTomcat Enterprise1
+Green action: Sleep
+Red action: DiscoverNetworkServices 10.0.98.168
+Step reward: -0.1
+Total reward: -9.09999999999999
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |   True  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 63
+
+Step number: 64
+Blue action: DecoyHarakaSMPT User3
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -9.19999999999999
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 64
+
+Step number: 65
+Blue action: DecoyApache User4
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.13.109
+Step reward: -0.1
+Total reward: -9.29999999999999
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 65
+
+Step number: 66
+Blue action: DecoyApache Enterprise0
+Green action: Sleep
+Red action: PrivilegeEscalate User4
+Step reward: -0.1
+Total reward: -9.39999999999999
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 66
+
+Step number: 67
+Blue action: DecoySvchost Op_Host0
+Green action: GreenPortScan
+Red action: DiscoverNetworkServices 10.0.98.168
+Step reward: -0.1
+Total reward: -9.49999999999999
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |   True  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 67
+
+Step number: 68
+Blue action: DecoyHarakaSMPT User2
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -9.599999999999989
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 68
+
+Step number: 69
+Blue action: DecoyHarakaSMPT User2
+Green action: GreenPortScan
+Red action: ExploitRemoteService 10.0.13.109
+Step reward: -0.1
+Total reward: -9.699999999999989
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 69
+
+Step number: 70
+Blue action: DecoyApache Enterprise0
+Green action: GreenPortScan
+Red action: PrivilegeEscalate User4
+Step reward: -0.1
+Total reward: -9.799999999999988
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 70
+
+Step number: 71
+Blue action: Analyse Op_Host2
+Green action: Sleep
+Red action: DiscoverNetworkServices 10.0.98.168
+Step reward: -0.1
+Total reward: -9.899999999999988
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |   True  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 71
+
+Step number: 72
+Blue action: DecoyVsftpd Defender
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -9.999999999999988
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 72
+
+Step number: 73
+Blue action: DecoyFemitter User4
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.13.109
+Step reward: -0.1
+Total reward: -10.099999999999987
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 73
+
+Step number: 74
+Blue action: DecoyHarakaSMPT Enterprise0
+Green action: GreenPortScan
+Red action: PrivilegeEscalate User4
+Step reward: -0.1
+Total reward: -10.199999999999987
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 74
+
+Step number: 75
+Blue action: Analyse Enterprise2
+Green action: GreenPortScan
+Red action: DiscoverNetworkServices 10.0.98.168
+Step reward: -0.1
+Total reward: -10.299999999999986
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |   True  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 75
+
+Step number: 76
+Blue action: Analyse User2
+Green action: GreenPortScan
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -10.399999999999986
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 76
+
+Step number: 77
+Blue action: DecoyHarakaSMPT User0
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.13.109
+Step reward: -0.1
+Total reward: -10.499999999999986
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 77
+
+Step number: 78
+Blue action: DecoyHarakaSMPT Enterprise0
+Green action: GreenPortScan
+Red action: PrivilegeEscalate User4
+Step reward: -0.1
+Total reward: -10.599999999999985
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 78
+
+Step number: 79
+Blue action: DecoyFemitter Defender
+Green action: GreenPortScan
+Red action: DiscoverNetworkServices 10.0.98.168
+Step reward: -0.1
+Total reward: -10.699999999999985
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |   True  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 79
+
+Step number: 80
+Blue action: Analyse Op_Host2
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -10.799999999999985
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 80
+
+Step number: 81
+Blue action: DecoySvchost User1
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.13.109
+Step reward: -0.1
+Total reward: -10.899999999999984
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 81
+
+Step number: 82
+Blue action: DecoyApache Enterprise0
+Green action: GreenPortScan
+Red action: PrivilegeEscalate User4
+Step reward: -0.1
+Total reward: -10.999999999999984
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 82
+
+Step number: 83
+Blue action: DecoyApache Op_Host1
+Green action: Sleep
+Red action: DiscoverNetworkServices 10.0.98.168
+Step reward: -0.1
+Total reward: -11.099999999999984
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |   True  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 83
+
+Step number: 84
+Blue action: DecoyHarakaSMPT User3
+Green action: GreenPortScan
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -11.199999999999983
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 84
+
+Step number: 85
+Blue action: DecoyHarakaSMPT User0
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.13.109
+Step reward: -0.1
+Total reward: -11.299999999999983
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 85
+
+Step number: 86
+Blue action: DecoyHarakaSMPT Enterprise0
+Green action: GreenPortScan
+Red action: PrivilegeEscalate User4
+Step reward: -0.1
+Total reward: -11.399999999999983
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 86
+
+Step number: 87
+Blue action: DecoyTomcat Enterprise0
+Green action: GreenPortScan
+Red action: DiscoverNetworkServices 10.0.98.168
+Step reward: -0.1
+Total reward: -11.499999999999982
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |   True  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 87
+
+Step number: 88
+Blue action: DecoyHarakaSMPT User2
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -11.599999999999982
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 88
+
+Step number: 89
+Blue action: DecoyHarakaSMPT Op_Server0
+Green action: GreenPortScan
+Red action: ExploitRemoteService 10.0.13.109
+Step reward: -0.1
+Total reward: -11.699999999999982
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 89
+
+Step number: 90
+Blue action: Remove Enterprise2
+Green action: Sleep
+Red action: PrivilegeEscalate User4
+Step reward: -0.1
+Total reward: -11.799999999999981
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 90
+
+Step number: 91
+Blue action: DecoyTomcat Enterprise0
+Green action: Sleep
+Red action: DiscoverNetworkServices 10.0.98.168
+Step reward: -0.1
+Total reward: -11.89999999999998
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |   True  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 91
+
+Step number: 92
+Blue action: DecoyHarakaSMPT User3
+Green action: GreenPortScan
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -11.99999999999998
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 92
+
+Step number: 93
+Blue action: DecoySmss Op_Server0
+Green action: Sleep
+Red action: ExploitRemoteService 10.0.13.109
+Step reward: -0.1
+Total reward: -12.09999999999998
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 93
+
+Step number: 94
+Blue action: DecoyApache Enterprise0
+Green action: GreenPortScan
+Red action: PrivilegeEscalate User4
+Step reward: -0.1
+Total reward: -12.19999999999998
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 94
+
+Step number: 95
+Blue action: DecoySSHD Op_Host0
+Green action: Sleep
+Red action: DiscoverNetworkServices 10.0.98.168
+Step reward: -0.1
+Total reward: -12.29999999999998
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |   True  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 95
+
+Step number: 96
+Blue action: DecoyFemitter Op_Server0
+Green action: GreenPortScan
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -12.399999999999979
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 96
+
+Step number: 97
+Blue action: Analyse Op_Host0
+Green action: GreenPortScan
+Red action: ExploitRemoteService 10.0.13.109
+Step reward: -0.1
+Total reward: -12.499999999999979
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 97
+
+Step number: 98
+Blue action: DecoyApache Enterprise0
+Green action: Sleep
+Red action: PrivilegeEscalate User4
+Step reward: -0.1
+Total reward: -12.599999999999978
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 98
+
+Step number: 99
+Blue action: DecoySSHD User2
+Green action: Sleep
+Red action: DiscoverNetworkServices 10.0.98.168
+Step reward: -0.1
+Total reward: -12.699999999999978
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |   True  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 99
+
+Step number: 100
+Blue action: DecoyHarakaSMPT User3
+Green action: GreenPortScan
+Red action: ExploitRemoteService 10.0.98.168
+Step reward: -0.1
+Total reward: -12.799999999999978
++----------------+-------------+-------------+-------+---------+------------+
+|     Subnet     |  IP Address |   Hostname  | Known | Scanned |   Access   |
++----------------+-------------+-------------+-------+---------+------------+
+| 10.0.98.160/28 | 10.0.98.167 |   Defender  | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.168 | Enterprise0 |  True |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.173 | Enterprise1 | False |  False  |    None    |
+| 10.0.98.160/28 | 10.0.98.171 | Enterprise2 | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.137 |   Op_Host0  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.129 |   Op_Host1  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.142 |   Op_Host2  | False |  False  |    None    |
+| 10.0.85.128/28 | 10.0.85.138 |  Op_Server0 | False |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.108 |    User0    |  True |  False  | Privileged |
+| 10.0.13.96/28  | 10.0.13.106 |    User1    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.105 |    User2    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.101 |    User3    |  True |  False  |    None    |
+| 10.0.13.96/28  | 10.0.13.109 |    User4    |  True |  False  | Privileged |
++----------------+-------------+-------------+-------+---------+------------+
+End of step 100

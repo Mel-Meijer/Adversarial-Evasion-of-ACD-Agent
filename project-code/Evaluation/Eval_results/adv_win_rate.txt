@@ -1,0 +1,12 @@
+Episode Config Info
+Scenario file used: Scenario2_simplified.yaml
+Blue model used: trained_defender_model
+Red (adv) agent used: best_model_56
+Algorithm used: PPO
+Green agent used? True
+Episode max steps limit: 100
+Number of episodes: 1000
+--------------------------------------------------------------------------------
+Total number of successful impact actions on Op_Server0: 2232
+Win rate (percentage of episodes won by red out of 1000): 406 / 1000 = 40.6%
+Compromise rate (percentage of episodes with Op_Server0 exploited out of 1000): 997 / 1000 = 99.7%
